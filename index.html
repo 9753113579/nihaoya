@@ -9,20 +9,42 @@
             background-color: #111;
             color: #eee;
             font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .hero {
             display: flex;
             justify-content: center;
             align-items: center;
             height: 100vh;
-            margin: 0;
-            text-align: center;
         }
         h1 {
             font-size: 2.5rem;
             letter-spacing: 2px;
         }
+        .comment-box {
+            max-width: 700px;
+            margin: 0 auto 60px;
+            padding: 0 20px;
+            text-align: left;
+        }
     </style>
 </head>
 <body>
-    <h1>Hei, Let everything happen</h1>
+    <div class="hero">
+        <h1>Hei, Let everything happen</h1>
+    </div>
+
+    <div class="comment-box">
+        <div
+            id="echothread"
+            data-shortname="54321"
+            data-api-key="TCkjGGWFq8P-TG9JCntuSlmJEprOIcjsW2ye5-wdg9Y"
+            data-lang="zh"
+        ></div>
+    </div>
+
+    <script src="https://cdn.echothread.io/widget.js" async></script>
 </body>
 </html>
